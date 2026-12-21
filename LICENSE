@@ -19,16 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-Third-Party & Data Notices:
-- Derived CCF 2026 venue index (`data/ccf-2026.json`) incorporates DBLP key
-  mappings cross-verified against WenyanLiu/CCFrank4dblp (MIT License) and
-  publicly published CCF 7th Edition catalog metadata.
-- `data/cn-journals.json` and `data/warning-journals.json` contain publicly
-  announced CCF 2025 Chinese high-quality journal directory (68 journals) and
-  CAS International Journal Warning List metadata (year-stamped).
-- Commercial/licensed journal metrics (such as Clarivate JCR Impact Factor or
-  CAS Partition Table exports) are NOT bundled in this repository. Users who
-  hold lawful local CSV exports may optionally build a personal local-only
-  `data/sci-journals.json` (gitignored) via `scripts/build_sci_local.py`.
