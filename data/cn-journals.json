@@ -1,0 +1,488 @@
+{
+  "meta": {
+    "source": "CCF 计算领域高质量科技期刊分级目录 (2025-04-16 官方 68 刊: T1 19 / T2 22 / T3 27，严格区分中文/英文版)",
+    "edition": "2025",
+    "updatedAt": "2026-12-21",
+    "license": "Public CCF catalog metadata",
+    "journalCount": 68,
+    "counts": {
+      "T1": 19,
+      "T2": 22,
+      "T3": 27,
+      "zh": 53,
+      "en": 15
+    },
+    "checksum": "sha256:dc0fa67c02a7cdd12dbbdff7e27e12b147d830759fa5815e52b033f636d52fa7"
+  },
+  "journals": [
+    {
+      "zh": "大数据挖掘与分析",
+      "en": "Big Data Mining and Analytics",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "2096-0654"
+      ]
+    },
+    {
+      "zh": "电子学报",
+      "en": "Chinese Journal of Electronics",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "1022-4653",
+        "2075-5597"
+      ]
+    },
+    {
+      "zh": "网络空间安全科学与技术",
+      "en": "Cybersecurity",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "2523-3246"
+      ]
+    },
+    {
+      "zh": "计算机科学前沿",
+      "en": "Frontiers of Computer Science",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "2095-2228",
+        "2095-2236"
+      ]
+    },
+    {
+      "zh": "信息与电子工程前沿",
+      "en": "Frontiers of Information Technology and Electronic Engineering",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "2095-9184",
+        "2095-9230"
+      ]
+    },
+    {
+      "zh": "自动化学报",
+      "en": "IEEE/CAA Journal of Automatica Sinica",
+      "tier": "T1",
+      "lang": "en",
+      "enAliases": [
+        "Journal of Automatica Sinica"
+      ],
+      "issns": [
+        "2329-9266",
+        "2329-9274"
+      ]
+    },
+    {
+      "zh": "计算机科学技术学报",
+      "en": "Journal of Computer Science and Technology",
+      "tier": "T1",
+      "lang": "en",
+      "issns": [
+        "1000-9000",
+        "1860-4749"
+      ],
+      "ambiguousEnName": true
+    },
+    {
+      "zh": "中国科学：信息科学",
+      "en": "Science China Information Sciences",
+      "tier": "T1",
+      "lang": "en",
+      "enAliases": [
+        "SCIENTIA SINICA Informationis"
+      ],
+      "issns": [
+        "1674-733X",
+        "1869-1919"
+      ]
+    },
+    {
+      "zh": "电子与信息学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "电子学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "科学通报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机辅助设计与图形学学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机研究与发展",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "软件学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "通信学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "自动化学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "中国科学：信息科学",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "中文信息学报",
+      "en": "",
+      "tier": "T1",
+      "lang": "zh"
+    },
+    {
+      "zh": "中国通信",
+      "en": "China Communications",
+      "tier": "T2",
+      "lang": "en",
+      "issns": [
+        "1673-5447"
+      ]
+    },
+    {
+      "zh": "计算数学",
+      "en": "Journal of Computational Mathematics",
+      "tier": "T2",
+      "lang": "en",
+      "issns": [
+        "0254-9409",
+        "1991-7139"
+      ]
+    },
+    {
+      "zh": "虚拟现实与智能硬件",
+      "en": "Virtual Reality and Intelligent Hardware",
+      "tier": "T2",
+      "lang": "en",
+      "issns": [
+        "2096-5796"
+      ]
+    },
+    {
+      "zh": "中兴通讯技术",
+      "en": "ZTE Communications",
+      "tier": "T2",
+      "lang": "en",
+      "issns": [
+        "1673-5188"
+      ]
+    },
+    {
+      "zh": "大数据",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机教育",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机科学",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机科学与探索",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机工程",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机工程与科学",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机工程与应用",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机系统应用",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机应用",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "密码学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "模式识别与人工智能",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "物联网学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "网络与信息安全学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "小型微型计算机系统",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "系统仿真学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "信息安全学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "智能系统学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    },
+    {
+      "zh": "光电子快报",
+      "en": "Optoelectronics Letters",
+      "tier": "T3",
+      "lang": "en",
+      "issns": [
+        "1673-1905",
+        "1993-5013"
+      ]
+    },
+    {
+      "zh": "定量生物学",
+      "en": "Quantitative Biology",
+      "tier": "T3",
+      "lang": "en",
+      "issns": [
+        "2095-4689",
+        "2095-4697"
+      ]
+    },
+    {
+      "zh": "工医艺的可视计算",
+      "en": "Visual Computing for Industry, Biomedicine, and Art",
+      "tier": "T3",
+      "lang": "en",
+      "issns": [
+        "2524-4442"
+      ]
+    },
+    {
+      "zh": "保密科学技术",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "高性能计算机技术",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "航空计算技术",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "集成电路与嵌入式系统",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机仿真",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机工程与设计",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机集成制造系统",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机技术与发展",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "机器人",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "计算机应用研究",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "密码与信息安全学报",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "软件导刊",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "软件和集成电路",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "数据与计算发展前沿",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "生物信息学",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "数值计算与计算机应用",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "图学学报",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "微电子学与计算机",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "网络空间安全",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "信号处理",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "信息安全研究",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "信息网络安全",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "应用科学学报",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "中兴通讯技术",
+      "en": "",
+      "tier": "T3",
+      "lang": "zh"
+    },
+    {
+      "zh": "中国图象图形学报",
+      "en": "",
+      "tier": "T2",
+      "lang": "zh"
+    }
+  ]
+}

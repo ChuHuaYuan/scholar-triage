@@ -1,0 +1,80 @@
+{
+  "manifest_version": 3,
+  "name": "ScholarTriage",
+  "version": "1.3.0",
+  "description": "离线优先、零登录、零追踪的 7 站学术论文挑货器（CCF 2026 + CCF 中文高质量期刊 68 刊 + 中科院预警 + 可选本地 SCI 导入 + Edge 端侧翻译 + 安全 BibTeX）。",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.crossref.org/*"
+  ],
+  "optional_host_permissions": [],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "ScholarTriage",
+    "default_popup": "src/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_page": "src/options.html",
+  "background": {
+    "service_worker": "src/background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://scholar.google.com/*",
+        "https://scholar.google.com.hk/*",
+        "https://scholar.google.com.tw/*",
+        "https://scholar.google.co.uk/*",
+        "https://scholar.google.co.jp/*",
+        "https://scholar.google.ca/*",
+        "https://scholar.google.de/*",
+        "https://scholar.google.fr/*",
+        "https://scholar.google.com.au/*",
+        "https://scholar.google.com.sg/*",
+        "https://scholar.google.cn/*",
+        "https://dblp.org/*",
+        "https://dblp.uni-trier.de/*",
+        "https://dblp.dagstuhl.de/*",
+        "https://arxiv.org/search/*",
+        "https://arxiv.org/list/*",
+        "https://arxiv.org/abs/*",
+        "https://ieeexplore.ieee.org/*",
+        "https://dl.acm.org/*",
+        "https://www.semanticscholar.org/*",
+        "https://kns.cnki.net/*",
+        "https://www.cnki.net/*",
+        "https://chn.oversea.cnki.net/*"
+      ],
+      "css": [
+        "src/ui/inline.css"
+      ],
+      "js": [
+        "src/translator/edge-translator.js",
+        "src/ui/badges.js",
+        "src/ui/toolbar.js",
+        "src/ui/sort-drawer.js",
+        "src/adapters/base.js",
+        "src/adapters/google-scholar.js",
+        "src/adapters/dblp.js",
+        "src/adapters/arxiv.js",
+        "src/adapters/ieee.js",
+        "src/adapters/acm.js",
+        "src/adapters/semantic-scholar.js",
+        "src/adapters/cnki.js",
+        "src/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

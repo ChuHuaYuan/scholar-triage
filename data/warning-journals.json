@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "source": "中国科学院文献情报中心《国际期刊预警名单》（2025年5本 + 2024年24本；历年名单不合并使用，界面显式标注年份）",
+    "editions": [
+      2025,
+      2024
+    ],
+    "latestYear": 2025,
+    "updatedAt": "2026-12-21",
+    "license": "Public CAS announcement metadata",
+    "entryCount": 29,
+    "checksum": "sha256:87054f3bd261ea54fa7600130ba350ad726d7bc9ab78ab94e2d07baeb743bdd9"
+  },
+  "entries": [
+    {
+      "year": 2025,
+      "name": "Wireless Personal Communications",
+      "issn": "0929-6212",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2025,
+      "name": "Natural Resources Forum",
+      "issn": "0165-0203",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2025,
+      "name": "Computers & Electrical Engineering",
+      "issn": "0045-7906",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2025,
+      "name": "Numerical Heat Transfer Part A-Applications",
+      "issn": "1040-7782",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2025,
+      "name": "Scalable Computing-Practice and Experience",
+      "issn": "1895-1767",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Cancers",
+      "issn": "2072-6694",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Diagnostics",
+      "issn": "2075-4418",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Environmental Science and Pollution Research",
+      "issn": "0944-1344",
+      "reason": "引用操纵、论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Fuel",
+      "issn": "0016-2361",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Clinical Medicine",
+      "issn": "2077-0383",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Personalized Medicine",
+      "issn": "2075-4426",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Radiologia Medica",
+      "issn": "0033-8362",
+      "reason": "引用操纵"
+    },
+    {
+      "year": 2024,
+      "name": "Bioengineered",
+      "issn": "2165-5979",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Connection Science",
+      "issn": "0954-0091",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Multimedia Tools and Applications",
+      "issn": "1380-7501",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Psychiatria Danubina",
+      "issn": "0353-5053",
+      "reason": "论文工厂"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Biobased Materials and Bioenergy",
+      "issn": "1556-6560",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Biomaterials and Tissue Engineering",
+      "issn": "2157-9083",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Biomedical Nanotechnology",
+      "issn": "1550-7033",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Nanoelectronics and Optoelectronics",
+      "issn": "1555-130X",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Journal of Sensors",
+      "issn": "1687-725X",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Materials Express",
+      "issn": "2158-5849",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Science of Advanced Materials",
+      "issn": "1947-2935",
+      "reason": "论文工厂、中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Alternative Therapies in Health and Medicine",
+      "issn": "1078-6791",
+      "reason": "中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "CMES-Computer Modeling in Engineering & Sciences",
+      "issn": "1526-1492",
+      "reason": "中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Experimental and Therapeutic Medicine",
+      "issn": "1792-0981",
+      "reason": "中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Frontiers in Energy Research",
+      "issn": "2296-598X",
+      "reason": "中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Mathematical Biosciences and Engineering",
+      "issn": "1547-1063",
+      "reason": "中国作者占比畸高"
+    },
+    {
+      "year": 2024,
+      "name": "Tropical Journal of Pharmaceutical Research",
+      "issn": "1596-5996",
+      "reason": "中国作者占比畸高"
+    }
+  ]
+}

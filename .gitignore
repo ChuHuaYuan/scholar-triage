@@ -1,0 +1,4 @@
+# Personal local-only compiled SCI/JCR index (never commit/redistribute publicly)
+data/sci-journals.json
+*.tmp
+__pycache__/

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScholarTriage</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        width: 310px;
+        padding: 14px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: #faf8f4;
+        color: #1c1917;
+        font-size: 13px;
+      }
+      .head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 10px;
+      }
+      .brand {
+        font-weight: 700;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .dot {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #c2410c;
+      }
+      .ver {
+        font-size: 11px;
+        color: #78716c;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e7e2d9;
+        border-radius: 10px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 4px 0;
+      }
+      .row label {
+        cursor: pointer;
+        font-size: 12.5px;
+      }
+      .stat-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 6px;
+        text-align: center;
+      }
+      .stat-box {
+        background: #f5f1e9;
+        border-radius: 8px;
+        padding: 6px 4px;
+      }
+      .stat-val {
+        font-weight: 700;
+        font-size: 15px;
+        color: #1c1917;
+      }
+      .stat-lbl {
+        font-size: 10.5px;
+        color: #78716c;
+        margin-top: 2px;
+      }
+      .meta {
+        font-size: 11px;
+        color: #78716c;
+        line-height: 1.45;
+      }
+      .actions {
+        display: flex;
+        gap: 8px;
+      }
+      button {
+        flex: 1;
+        padding: 7px 10px;
+        border-radius: 8px;
+        border: 1px solid #ddd6ca;
+        background: #ffffff;
+        color: #1c1917;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #f0ece4;
+      }
+      button.primary {
+        background: #1c1917;
+        color: #faf8f4;
+        border-color: #1c1917;
+      }
+      button.primary:hover {
+        background: #292524;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background: #1c1e22; color: #f4f4f5; }
+        .card { background: #252830; border-color: #363b45; }
+        .stat-box { background: #2d313b; }
+        .stat-val { color: #f4f4f5; }
+        .ver, .stat-lbl, .meta { color: #a1a1aa; }
+        button { background: #2b2f38; border-color: #404654; color: #f4f4f5; }
+        button:hover { background: #363b47; }
+        button.primary { background: #f4f4f5; color: #18181b; border-color: #f4f4f5; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="head">
+      <div class="brand"><span class="dot"></span><span>ScholarTriage</span></div>
+      <span class="ver">v1.3.0 · 离线优先</span>
+    </div>
+
+    <div class="card">
+      <div class="row">
+        <label for="toggle-enabled">启用学术徽章与工具栏</label>
+        <input id="toggle-enabled" type="checkbox" />
+      </div>
+      <div class="row">
+        <label for="toggle-auto-tr">Edge 本地模型就绪后自动翻标题</label>
+        <input id="toggle-auto-tr" type="checkbox" />
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="stat-grid">
+        <div class="stat-box">
+          <div class="stat-val" id="stat-venues">-</div>
+          <div class="stat-lbl">CCF 2026 条目</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="stat-visited">-</div>
+          <div class="stat-lbl">已访问</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val" id="stat-read">-</div>
+          <div class="stat-lbl">已读</div>
+        </div>
+      </div>
+      <div class="meta" id="meta-line" style="margin-top: 8px;">加载本地索引信息…</div>
+    </div>
+
+    <div class="actions">
+      <button id="btn-webvpn" type="button">校园 WebVPN ↗</button>
+      <button id="btn-options" class="primary" type="button">设置与备份</button>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ScholarTriage 设置</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        margin: 0;
+        padding: 28px 20px 48px;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        background: #faf8f4;
+        color: #1c1917;
+        font-size: 14px;
+        line-height: 1.5;
+      }
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 20px;
+      }
+      .lead {
+        margin: 0 0 20px;
+        color: #78716c;
+        font-size: 13px;
+      }
+      .card {
+        background: #ffffff;
+        border: 1px solid #e7e2d9;
+        border-radius: 12px;
+        padding: 16px 18px;
+        margin-bottom: 16px;
+      }
+      .card h2 {
+        margin: 0 0 12px;
+        font-size: 14.5px;
+      }
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 7px 0;
+        border-bottom: 1px solid #f2eee6;
+      }
+      .row:last-child {
+        border-bottom: none;
+      }
+      .desc {
+        font-size: 12px;
+        color: #78716c;
+      }
+      input[type="url"] {
+        width: 310px;
+        max-width: 100%;
+        padding: 6px 10px;
+        border-radius: 8px;
+        border: 1px solid #d6cfc3;
+        background: #faf8f4;
+        color: #1c1917;
+        font-size: 13px;
+      }
+      .btn-row {
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 10px;
+      }
+      button {
+        padding: 7px 14px;
+        border-radius: 8px;
+        border: 1px solid #d6cfc3;
+        background: #faf8f4;
+        color: #1c1917;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #ede8df;
+      }
+      button.danger {
+        color: #b42318;
+        border-color: #f4c7c3;
+        background: #fdf2f2;
+      }
+      .status {
+        margin-top: 10px;
+        font-size: 12.5px;
+        color: #067647;
+        min-height: 18px;
+      }
+      .meta-box {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 12px;
+        background: #f5f1e9;
+        padding: 10px 12px;
+        border-radius: 8px;
+        white-space: pre-wrap;
+        word-break: break-all;
+      }
+      @media (prefers-color-scheme: dark) {
+        body { background: #1c1e22; color: #f4f4f5; }
+        .card { background: #252830; border-color: #363b45; }
+        .row { border-color: #31353e; }
+        .lead, .desc { color: #a1a1aa; }
+        input[type="url"], button { background: #2b2f38; border-color: #404654; color: #f4f4f5; }
+        button:hover { background: #363b47; }
+        .meta-box { background: #1f2229; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <h1>ScholarTriage 设置 (v1.3.0)</h1>
+      <p class="lead">离线优先（CCF 2026 + CAS 2025 + JCR 2024 + CCF 中文高质量期刊 68 刊 + 中科院预警）· 零账号/零追踪 · 仅对 Scholar 截断条目按需查询 CrossRef 公开元数据</p>
+
+      <div class="card">
+        <h2>显示与匹配选项</h2>
+        <div class="row">
+          <div>
+            <div>启用扩展</div>
+            <div class="desc">关闭后立即隐藏所有徽章与工具栏</div>
+          </div>
+          <input id="opt-enabled" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>显示中科院 2025 终版与 JCR 2024 徽章</div>
+            <div class="desc">本机个人 SCI 索引（22,463 本期刊，按 ISSN 与精确刊名匹配，显式标明年份口径）</div>
+          </div>
+          <input id="opt-sci" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>行内显示 JCR 2024 影响因子 (IF)</div>
+            <div class="desc">关闭后行内仅保留 <code>JCR24 Q1</code>，影响因子仍可在鼠标悬停时查看</div>
+          </div>
+          <input id="opt-jcr-if" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>Google Scholar 截断出处 CrossRef 自动补全</div>
+            <div class="desc">默认开启，仅针对含 <code>...</code> 截断的论文卡片向 <code>api.crossref.org</code> 发送「标题 + 首作者姓氏 + 年份」核验完整刊名与 ISSN（限速 2 次/秒，30 天本地缓存，关闭后即完全离线）</div>
+          </div>
+          <input id="opt-crossref" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>显示「疑似 / 待核实」与「非主会」虚线徽章</div>
+            <div class="desc">例如 Google Scholar 截断出处、arXiv 作者声明录用、SIGCOMM Poster 等（始终不进入确定性 A 类筛选）</div>
+          </div>
+          <input id="opt-probable" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>显示「多义待核」徽章</div>
+            <div class="desc">例如缺少上下文消歧的裸 FSE (A/B)、裸 ASE (A/B)</div>
+          </div>
+          <input id="opt-ambiguous" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>显示自动「已访问」标签</div>
+            <div class="desc">点开过论文链接后自动标「已访问」，与手动「✓ 已读」独立区分</div>
+          </div>
+          <input id="opt-visited" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>arXiv 显示开源代码 <code>&lt;/&gt; Code</code> 标</div>
+            <div class="desc">纯本地离线从页面评论与摘要提取 GitHub / GitLab 仓库链接</div>
+          </div>
+          <input id="opt-code" type="checkbox" />
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Edge 原生端侧翻译（零隐私外发）</h2>
+        <div class="row">
+          <div>
+            <div>本地模型状态</div>
+            <div class="desc" id="tr-status">检测中…</div>
+          </div>
+          <button id="btn-check-tr" type="button">检测 / 预下载本地模型</button>
+        </div>
+        <div class="row">
+          <div>
+            <div>模型就绪后自动翻译英文标题</div>
+            <div class="desc">关闭时需在学术页工具栏点击「译」按钮触发</div>
+          </div>
+          <input id="opt-auto-tr" type="checkbox" />
+        </div>
+        <div class="btn-row">
+          <button id="btn-clear-cache" type="button">清空译文缓存 (IndexedDB)</button>
+          <button id="btn-clear-cr-cache" type="button">清空 CrossRef 补全缓存</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>校园正版入口（官方门户 + CARSI）</h2>
+        <div class="row">
+          <div>
+            <div>显示校园入口与「复制链接」按钮</div>
+            <div class="desc">绝不硬编码私钥、不采集登录后 Cookie 或加密 URL</div>
+          </div>
+          <input id="opt-campus" type="checkbox" />
+        </div>
+        <div class="row">
+          <div>
+            <div>WebVPN 官方门户地址</div>
+            <div class="desc">可填写所在高校的官方 WebVPN 地址（例如 <code>https://webvpn.example.edu.cn/</code>），留空则不显示 WebVPN 直达项</div>
+          </div>
+          <input id="opt-webvpn" type="url" placeholder="https://webvpn.example.edu.cn/" />
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>阅读资产备份（永久留存，不做静默淘汰）</h2>
+        <div class="meta-box" id="telemetry-box">加载存储与数据集元信息…</div>
+        <div class="btn-row">
+          <button id="btn-export" type="button">导出阅读记录 JSON</button>
+          <button id="btn-import" type="button">导入阅读记录 JSON</button>
+          <input id="file-import" type="file" accept="application/json" hidden />
+          <button id="btn-clear-reading" class="danger" type="button">清空阅读记录</button>
+        </div>
+        <div class="status" id="status-msg"></div>
+      </div>
+    </div>
+
+    <script src="options.js"></script>
+  </body>
+</html>
